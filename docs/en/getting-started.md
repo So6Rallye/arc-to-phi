@@ -61,6 +61,10 @@ Creating a new plan is a new import and may create duplicate objects. It is not 
 
 Keep the working folder at the same absolute location while you need its run data. Preparing another plan creates another local source copy; unused plans are not removed automatically.
 
+## 6. Complete browsing-data import in Phi
+
+For cookies, browsing history and extensions, use [Phi's native importer](phi-native-import.md) from the destination space. Leave Bookmarks off if they were already reconstructed here. Repeat for each distinct destination profile; spaces sharing a profile share these categories.
+
 ## Optional configuration
 
 `PHI_SKILL_PATH` can point to the skill folder of a custom Phi installation (the folder containing `scripts/runner.mjs`). `ARC_PHI_PORT` can set a fixed local port. Otherwise the OS assigns a free port.

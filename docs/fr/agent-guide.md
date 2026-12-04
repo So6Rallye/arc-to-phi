@@ -27,7 +27,7 @@ Ces prompts demandent à l’agent de préparer une migration adaptée à l’in
 
 Conservez les profils source distincts, y compris lorsque plusieurs espaces partagent un même profil. Ne déduisez pas les identifiants d’un nom de répertoire Chromium. Ne copiez pas les bases Chromium brutes et ne contournez aucun refus de permission. Une suppression demande une intention séparée de l’utilisateur et peut être indisponible via l’API agent de Phi.
 
-Cookies, mots de passe, historique et extensions sont exclus. Si Phi propose un import officiel de ces éléments, traitez-le séparément et vérifiez les profils source et destination. Aucune réussite d’import des cookies n’est revendiquée ici.
+Cookies, mots de passe, historique et extensions sont exclus de ce workflow avec un agent. Pour les cookies, l’historique et les extensions, suivez la [procédure d’import natif de Phi](phi-native-import.md) depuis le bon espace de destination. Son profil reçoit ces données ; répétez une fois par profil distinct et laissez les favoris désactivés s’ils sont déjà reconstruits. La vérification de la barre latérale ne contrôle pas la réussite de cet import natif.
 
 Gardez données de navigation, plans, captures, journaux et rapports dans un dossier privé ignoré par Git. Ne les joignez jamais aux issues. Voir [Confidentialité](privacy.md) et [Dépannage](troubleshooting.md).
 

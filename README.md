@@ -64,6 +64,8 @@ All screenshots use fictional browsing data. For the illustrated instructions, s
 
 Cookies, passwords, history and extensions are **not** migrated by this tool. Local file links remain links; their files are not copied. Browser themes are Phi presets rather than exact Arc colors. Existing destination spaces retain their names and appearance.
 
+**Complete the migration in Phi:** open the destination space, then **Phi menu → More tools → Import from another browser…**. Select Arc and the matching source entry to import **cookies, browsing history and extensions** with Phi's own importer. If this tool already imported your bookmarks, leave **Bookmarks** off to avoid duplicates. These browsing categories belong to the space's **profile**: spaces sharing a profile share them, so repeat for each distinct destination profile. Follow the [native-import walkthrough](docs/en/phi-native-import.md).
+
 Imported session tabs were not reliably restored after restarting Phi 0.9.0.31 in a clean test instance. Choose **Bookmark folder** when you want to keep those links. See the [validation record](docs/VALIDATION.md).
 
 ## How imports behave

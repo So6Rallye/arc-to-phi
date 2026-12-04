@@ -62,7 +62,9 @@ Toutes les captures utilisent des données de navigation fictives. Les étapes i
 | Vues partagées ouvertes    | Onglets séparés               | Liens sélectionnés conservés, sans disposition en volets                                    |
 | Dossiers dynamiques        | Dossiers statiques            | Contenu sélectionné conservé                                                                |
 
-Les cookies, mots de passe, historique et extensions **ne sont pas transférés**. Les liens vers des fichiers locaux restent des liens ; les fichiers ne sont pas copiés. Les thèmes sont des préréglages Phi. Les espaces de destination existants conservent leurs noms et leur apparence.
+Les cookies, mots de passe, historique et extensions **ne sont pas transférés par notre outil**. Les liens vers des fichiers locaux restent des liens ; les fichiers ne sont pas copiés. Les thèmes sont des préréglages Phi. Les espaces de destination existants conservent leurs noms et leur apparence.
+
+**Complétez la migration dans Phi :** ouvrez l’espace de destination, puis **menu Phi → Plus d’outils → Importer depuis un autre navigateur…**. Sélectionnez Arc et la source correspondante pour importer **cookies, historique de navigation et extensions** avec l’importeur de Phi. Si notre outil a déjà importé les favoris, laissez **Favoris** désactivé pour éviter les doublons. Ces données dépendent du **profil** associé à l’espace : les espaces partageant un profil les partagent aussi. Répétez donc pour chaque profil de destination distinct. Voir la [procédure d’import natif](docs/fr/phi-native-import.md).
 
 La restauration des onglets importés après redémarrage n’a pas été fiable avec Phi 0.9.0.31 dans une instance neuve. Choisissez **Dossier de favoris** pour conserver ces liens. Voir le [bilan des vérifications](docs/VALIDATION.md).
 

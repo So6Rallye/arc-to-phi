@@ -27,7 +27,7 @@ These are instructions for an agent to prepare a migration for the actual instal
 
 Keep distinct source profiles separate, including when multiple spaces share one profile. Do not infer identity from a Chromium directory's name. Do not copy raw Chromium databases or bypass permission refusals. Deletions require separate user intent and may be unavailable through Phi's agent API.
 
-Cookies, passwords, history and extensions are outside this workflow. If your Phi build offers a supported browser import for these, treat it separately and check the source/destination profile yourself. No cookie-import success is claimed here.
+Cookies, passwords, history and extensions are outside this agent workflow. For cookies, history and extensions, follow the separate [Phi native-import walkthrough](phi-native-import.md) from the correct destination space. Its profile receives these categories; repeat once per distinct profile, and leave bookmarks off if already reconstructed. Native-import success is not checked by the agent's sidebar verification.
 
 Keep browser data, plans, snapshots, journals and screenshots in a Git-ignored private folder. Never paste them into public issues. See [Privacy](privacy.md) and [Troubleshooting](troubleshooting.md).
 

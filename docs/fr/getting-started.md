@@ -61,6 +61,10 @@ Un nouveau plan est un nouvel import et peut créer des doublons. Consultez le [
 
 Gardez le dossier de travail au même emplacement absolu tant que ses exécutions restent utiles. Chaque nouveau plan conserve une copie source locale ; les plans inutilisés ne sont pas supprimés automatiquement.
 
+## 6. Compléter l’import des données dans Phi
+
+Pour les cookies, l’historique et les extensions, utilisez [l’importeur natif de Phi](phi-native-import.md) depuis l’espace de destination. Laissez Favoris désactivé s’ils ont déjà été reconstruits ici. Répétez pour chaque profil de destination distinct ; les espaces d’un même profil partagent ces données.
+
 ## Configuration facultative
 
 `PHI_SKILL_PATH` peut pointer vers le dossier du skill de votre installation Phi, contenant `scripts/runner.mjs`. `ARC_PHI_PORT` fixe le port local ; sinon, un port libre est attribué.
