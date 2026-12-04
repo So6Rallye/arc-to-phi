@@ -22,10 +22,14 @@ Final automated suite: **37 tests passed**. See the [independent Opus review](RE
 
 ## Not yet checked
 
-- Other Phi builds, Windows installations or Node versions beyond the local Node 22 environment. The GitHub workflow will exercise Node 22/24 and Windows/Linux after publication; those runs have not happened yet. Real migration remains Windows only.
+- Other Phi builds and Windows installations beyond the isolated local integration environment. Real migration remains Windows only.
+
+## Published repository checks
+
+The [first public GitHub Actions run](https://github.com/So6Rallye/arc-to-phi/actions/runs/47318304237) passed all four configurations: Windows and Ubuntu, each with Node.js 22 and 24. Every configuration ran the 37 automated tests and static checks. This validates the automated suite across those environments, not real Phi migration on Linux.
 
 The earlier personal migration is not used as proof for these results. The integration used fictional data and the new application code. It exercised the HTTP routes and runner rather than automating the confirmation button. Test run files remain private.
 
 ## Français
 
-L’import réel a été contrôlé dans une instance Phi séparée avec des données fictives. Import immédiat, relecture et reprise sans créations supplémentaires ont réussi. Les onglets de session ne sont pas restaurés de façon fiable après redémarrage sur le build testé ; l’application permet de conserver leurs liens dans des dossiers de favoris. Les exécutions GitHub Actions ne sont pas encore disponibles avant publication.
+L’import réel a été contrôlé dans une instance Phi séparée avec des données fictives. Import immédiat, relecture et reprise sans créations supplémentaires ont réussi. Les onglets de session ne sont pas restaurés de façon fiable après redémarrage sur le build testé ; l’application permet de conserver leurs liens dans des dossiers de favoris. Après publication, les 37 tests automatisés et les contrôles statiques ont réussi sur Windows et Ubuntu, avec Node.js 22 et 24. La migration réelle reste réservée à Windows.
