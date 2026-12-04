@@ -2,6 +2,8 @@
 
 [Accueil](../../README.fr.md) · [English](../en/phi-native-import.md)
 
+**Pour une migration classique avec Phi Windows 0.10.0 ou plus récent, commencez plutôt par Plus d’outils → Migrer depuis Arc…** Les [notes de version 0.10.0](https://github.com/phibrowser/phibrowser-win/releases/tag/v0.10.0) décrivent une migration native qui recrée l’organisation Arc et importe les données de navigation ensemble. Les instructions ci-dessous concernent le cas où vous avez choisi l’assistant sélectif de ce dépôt et souhaitez compléter ses destinations existantes. Ne lancez pas les deux migrations complètes pour le même contenu.
+
 L’assistant Arc → Phi reconstruit les espaces, Essentiels et favoris sélectionnés. L’importeur de navigateur intégré à Phi sert ensuite à transférer les cookies, l’historique de navigation et les extensions. Le menu et les catégories ci-dessous existent dans le build Windows utilisé pour ce guide ; les options peuvent varier selon la version.
 
 Cette étape se fait manuellement dans Phi, sans utiliser l’application d’assistance ni un agent IA.

@@ -8,11 +8,15 @@
 
 A local migration assistant with checkboxes for spaces, Essentials, folders, bookmarks and open tabs. Preview the destinations before importing, then verify the result in Phi.
 
+**Phi now includes native Arc migration.** For a standard move, try **Phi menu → More tools → Migrate from Arc…** first. [Phi for Windows 0.10.0](https://github.com/phibrowser/phibrowser-win/releases/tag/v0.10.0) adds reconstruction of Arc profiles, Spaces, pinned tabs, folders and Favorites, plus history, cookies and extensions. You do not need this repository for that workflow. Use this assistant when you want individual item selection, custom destinations, a preview and a local migration journal. Choose one approach for the same content to avoid duplicates.
+
 **Choose your path:** use the graphical app below (**no AI agent required**), or follow the [local-agent guide](docs/en/agent-guide.md) with your own assistant. Both approaches run on the Windows computer where Phi is installed.
 
 ![Selecting individual folders, bookmarks and tabs in an example space](docs/assets/customize.png)
 
 ## Start here
+
+Tested with **Phi 0.9.0.31 and 0.10.0.33**, Windows 11 x64 and Node.js 22.22.3. Selected imports, immediate verification and reruns passed on both builds; bookmark-folder mode also passed verification after a process restart. Open-tab persistence is not guaranteed. See the [version-by-version results](docs/VALIDATION.md#tested-versions).
 
 You need **Windows**, **Node.js 22 or newer**, **Phi Browser**, and an Arc Windows sidebar file. There are no npm dependencies to install. The application opens in your browser and runs on your computer.
 

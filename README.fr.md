@@ -8,11 +8,15 @@
 
 Un assistant local avec des cases à cocher pour les espaces, Essentiels, dossiers, favoris et onglets. Vérifiez les destinations avant l’import, puis contrôlez le résultat dans Phi.
 
+**Phi propose désormais une migration Arc native.** Pour un transfert classique, essayez d’abord **menu Phi → Plus d’outils → Migrer depuis Arc…**. [Phi pour Windows 0.10.0](https://github.com/phibrowser/phibrowser-win/releases/tag/v0.10.0) ajoute la reconstruction des profils, espaces, onglets épinglés, dossiers et favoris Arc, ainsi que l’historique, les cookies et les extensions. Ce dépôt n’est pas nécessaire pour ce parcours. Cet assistant reste une alternative pour sélectionner les éléments individuellement, personnaliser les destinations, prévisualiser le plan et conserver un journal local. Choisissez une seule méthode pour un même contenu afin d’éviter les doublons.
+
 **Choisissez votre méthode :** utilisez l’application graphique ci-dessous (**aucun agent IA nécessaire**), ou suivez le [guide avec un agent local](docs/fr/agent-guide.md). Les deux méthodes fonctionnent sur le même ordinateur Windows que Phi.
 
 ![Sélection individuelle de dossiers, favoris et onglets dans un espace fictif](docs/assets/customize.fr.png)
 
 ## Démarrer
+
+Testé avec **Phi 0.9.0.31 et 0.10.0.33**, Windows 11 x64 et Node.js 22.22.3. Import sélectionné, vérification immédiate et reprise réussis sur les deux builds ; le mode dossiers de favoris a aussi passé la vérification après redémarrage du processus. La persistance des onglets ouverts n’est pas garantie. Voir les [résultats par version](docs/VALIDATION.md#tested-versions).
 
 Prérequis : **Windows**, **Node.js 22 ou plus récent**, **Phi Browser** et une barre latérale Arc Windows. Aucune dépendance npm à installer. L’interface s’ouvre dans votre navigateur et fonctionne sur votre ordinateur.
 
