@@ -1,0 +1,18 @@
+Apply the Arc → Phi migration plan we just prepared, using only the selections, mappings and adaptations approved in this conversation. I authorize you to create the selected profiles, Spaces, Essentials, folders and bookmarks, and handle selected ordinary tabs in the reviewed mode. You may activate these Spaces in turn for the required operations and checks.
+
+- Before the first apply, check that the source still matches the plan’s hash. Keep an immutable local source copy and plan. Resume and verification of a started run must use these saved files even if live Arc later changes or is uninstalled; do not make a new import to resume.
+- Use only the installed Phi skill’s documented capabilities and official transport. Do not replace Phi’s internal files or copy raw Chromium profiles.
+- If a real test is needed, propose it first in a separate empty Phi instance with fictional data and no account sync. Do not create test profiles or spaces in my regular browser without separate approval.
+- Check the effective scope of Essentials: it must support the profile isolation specified in the plan. If a setting needs changing, explain its effect on existing Spaces before changing it.
+- Preserve my existing objects. Do not delete any Space, profile, folder or bookmark, including old “Imported from Arc” folders and test objects. Report any suggested manual cleanup at the end.
+- Create or reuse profiles and Spaces according to the plan. Reproduce names, order, emojis and colors as closely as Phi supports.
+- Recreate Essentials in the correct profile, then bookmarks and folders in the correct Space, preserving names, URLs, nesting and order. Apply the agreed adaptations for live folders or split views.
+- Handle only the ordinary tabs selected in the approved plan. Save their links in bookmark folders for durability, or open them only if explicitly chosen. Open-tab identity and session restoration are not guaranteed after restarting Phi. Do not open unselected bookmarks.
+- For closed Spaces or changes to ordering, check the actual build’s behavior and read back after opening or moving items. A response acknowledging an operation does not prove persistence.
+- Record identifier mappings, intentions and results locally in a journal. Read the actual state before resuming after an interruption; do not blindly repeat an operation with an uncertain result.
+- Provide a read-only verification mode and a way to resume without adding duplicates. Never reuse another user’s journal or identifiers.
+- Do not transfer cookies, passwords, history or extensions in this operation. Do not visit all my private links to load their favicons.
+
+Finish by comparing source and destination: profiles, Space associations, Essentials isolated by profile, bookmarks, folders, names, normalized URLs, hierarchy, order, regular tabs and split members. Report counts, discrepancies and observed limitations. Do not claim a “complete import” if any items remain unverified.
+
+If a capability is refused, stop that action, report the error and continue independent authorized work. Do not bypass Phi’s restrictions.

@@ -1,0 +1,7 @@
+I have restarted Phi. Reconnect using the official skill and perform a read-only verification using this migration’s plan and journal.
+
+Compare profiles, Spaces, associations, Essentials, folders, bookmarks, URLs, names, hierarchy and order against the Arc source used. Also check persistence of regular tabs and splits, without automatically reopening missing tabs.
+
+Check for duplicates using the expected identifiers and locations: a URL intentionally repeated in Arc should not be deleted. Report old imports and test objects separately. Do not delete anything.
+
+Report expected and observed counts, discrepancies and unverified items. Keep private details in local reports.

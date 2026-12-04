@@ -1,0 +1,7 @@
+J’ai redémarré Phi. Reconnecte-toi avec le skill officiel et lance une vérification en lecture seule à partir du plan et du journal de cette migration.
+
+Compare les profils, espaces, associations, Essentiels, dossiers, favoris, URL, noms, hiérarchie et ordre avec la source Arc utilisée. Vérifie aussi la persistance des onglets ordinaires et des splits, sans rouvrir automatiquement les onglets manquants.
+
+Contrôle les doublons en tenant compte des identifiants et emplacements attendus : une URL répétée volontairement dans Arc n’est pas à supprimer. Signale séparément les anciens imports et les objets de test. Ne supprime rien.
+
+Donne les comptages attendus et observés, les écarts et les éléments non vérifiés. Garde les détails privés dans les rapports locaux.

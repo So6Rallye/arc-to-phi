@@ -1,0 +1,21 @@
+I want to migrate my Arc structure to Phi on this Windows computer, using the official phi-browser skill installed by Phi.
+
+Start with a read-only analysis. Do not modify my Spaces, profiles, bookmarks or tabs yet.
+
+1. Read the installed phi-browser skill’s SKILL.md, then references/install.md and references/management.md. Consult references/verbs.md for capabilities or parameters not explained in the main documentation. Check the Phi version, paths and Node >= 22. Use the official runner and its management transport; do not directly modify Phi’s internal files.
+
+2. Check “Allow agents to control Phi” and “Allow agents to operate your Spaces”. If a setting is disabled, explain which one I need to enable without bypassing the refusal. Do not reveal or copy any connection token.
+
+3. Locate my Arc source. On the reference Windows installation, it was under:
+%LOCALAPPDATA%\Packages\TheBrowserCompany.Arc_*\LocalCache\Local\Arc\StorableSidebar.json
+Discover the actual path. If multiple sources are plausible, ask which to use. Inspect the actual schema: do not assume identifiers or a structure identical to an example.
+
+4. Save a local copy of the source used and an inventory of Phi before migration in the working folder. Keep browsing data and detailed reports in a private subfolder excluded from Git. Do not publish private URLs or browsing data.
+
+5. Inspect Arc profiles, Spaces and their associations, Essentials per profile, pinned items per Space, nested folders, regular tabs and split views. Preserve source identifiers, names, URLs, order and hierarchy. Identify unsupported items.
+
+6. Prepare a local plan with a source-file hash, counts and Arc → Phi mappings. Identify existing objects that can be reused. Multiple Arc Spaces can share a profile: preserve this association. Never merge two distinct Arc profiles. Do not infer mappings solely from names such as “Default” or “Profile 1”.
+
+7. Present a summary of mappings, planned creations, adaptations and ambiguities. Do not treat an HTML bookmarks file as a complete backup of Arc’s structure.
+
+Stop after preparing the plan, without modifying Phi. I will provide the application prompt next.

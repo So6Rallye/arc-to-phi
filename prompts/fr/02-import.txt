@@ -1,0 +1,18 @@
+Applique le plan de migration Arc → Phi que nous venons de préparer, uniquement avec les sélections, correspondances et adaptations validées dans cette conversation. Je t’autorise à créer les profils, espaces, Essentiels, dossiers et favoris sélectionnés et à traiter les onglets ordinaires choisis selon le mode prévu. Tu peux activer successivement ces espaces pour les opérations et vérifications nécessaires.
+
+- Avant le premier import, vérifie que la source correspond toujours à l’empreinte du plan. Conserve une copie locale immuable de la source et du plan. La reprise et la vérification d’une exécution commencée doivent utiliser ces copies, même si Arc change ou est désinstallé ; ne crée pas un nouvel import pour reprendre.
+- Utilise exclusivement les capacités documentées du skill Phi installé et le transport officiel. Aucun remplacement de fichiers internes Phi, aucune copie brute de profil Chromium.
+- Si un test réel est nécessaire, propose-le d’abord dans une instance Phi séparée et vide, avec des données fictives et sans synchronisation de compte. Ne crée aucun objet de test dans mon navigateur habituel sans accord séparé.
+- Vérifie la portée effective des Essentiels : elle doit permettre l’isolation par profil prévue au plan. Si un réglage doit changer, explique son effet sur les espaces existants avant de le changer.
+- Préserve mes objets existants. Ne supprime aucun espace, profil, dossier ou favori, y compris les anciens dossiers « Importés depuis Arc » et les objets de test. Signale à la fin le nettoyage manuel éventuel.
+- Crée ou réutilise les profils et espaces suivant le plan. Reproduis noms, ordre, emojis et couleurs au plus proche des possibilités de Phi.
+- Recrée les Essentiels dans le bon profil, puis les favoris et dossiers dans le bon espace, en respectant noms, URL, imbrication et ordre. Applique les adaptations décidées pour les dossiers dynamiques ou vues partagées.
+- Traite uniquement les onglets ordinaires sélectionnés dans le plan approuvé. Conserve leurs liens dans des dossiers de favoris, ou ouvre-les seulement si ce choix est explicite. Identifiants et restauration de session ne sont pas garantis après redémarrage de Phi. N’ouvre aucun favori non sélectionné.
+- Pour les espaces fermés ou les changements d’ordre, vérifie le comportement réel du build et relis après ouverture ou déplacement. Une réponse d’envoi ne prouve pas la persistance.
+- Enregistre localement les correspondances d’identifiants, les intentions et les résultats dans un journal. Relis l’état avant toute reprise après interruption ; ne recrée pas aveuglément une opération dont le résultat est incertain.
+- Prévois un mode de vérification en lecture seule et une reprise sans nouveaux doublons. Ne reprends jamais le journal ou les identifiants d’un autre utilisateur.
+- Ne transfère aucun cookie, mot de passe, historique ou extension dans cette opération. Ne visite pas tous mes liens privés pour charger leurs favicons.
+
+Termine par une comparaison source/destination : profils, associations aux espaces, Essentiels isolés par profil, favoris, dossiers, noms, URL normalisées, hiérarchie, ordre, onglets ordinaires et membres des splits. Donne les comptages, écarts et limites observées. Ne déclare pas « import complet » si des éléments restent non vérifiés.
+
+En cas de refus de capacité, arrête l’action concernée, rapporte l’erreur et continue les travaux indépendants autorisés. Ne contourne pas les restrictions de Phi.

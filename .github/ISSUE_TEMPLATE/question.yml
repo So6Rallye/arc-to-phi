@@ -1,0 +1,20 @@
+name: Question or suggestion / Question ou suggestion
+description: Ask for help, propose an improvement or report compatibility.
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Question
+        - Feature suggestion / Suggestion
+        - Compatibility report / Compatibilité
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Détails
+      description: Include relevant versions. Never paste private URLs, browsing files or tokens.
+    validations:
+      required: true

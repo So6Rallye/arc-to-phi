@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "sidebar": {
+    "containers": [
+      {
+        "global": {}
+      },
+      {
+        "spaces": [
+          "personal",
+          {
+            "id": "personal",
+            "title": "Personal",
+            "profile": {
+              "default": true
+            },
+            "customInfo": {
+              "iconType": {
+                "emoji_v2": "🌿"
+              }
+            },
+            "newContainerIDs": [
+              {
+                "pinned": {}
+              },
+              "personal-pinned",
+              {
+                "unpinned": {}
+              },
+              "personal-open"
+            ]
+          },
+          "reading",
+          {
+            "id": "reading",
+            "title": "Reading",
+            "profile": {
+              "default": true
+            },
+            "customInfo": {
+              "iconType": {
+                "emoji_v2": "📚"
+              }
+            },
+            "newContainerIDs": [
+              {
+                "pinned": {}
+              },
+              "reading-pinned",
+              {
+                "unpinned": {}
+              },
+              "reading-open"
+            ]
+          },
+          "work",
+          {
+            "id": "work",
+            "title": "Work",
+            "profile": {
+              "custom": {
+                "_0": {
+                  "directoryBasename": "Profile 2",
+                  "machineID": "fictional-machine"
+                }
+              }
+            },
+            "customInfo": {
+              "iconType": {
+                "emoji_v2": "✳️"
+              }
+            },
+            "newContainerIDs": [
+              {
+                "pinned": {}
+              },
+              "work-pinned",
+              {
+                "unpinned": {}
+              },
+              "work-open"
+            ]
+          }
+        ],
+        "items": [
+          "essential-root-a",
+          {
+            "id": "essential-root-a",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "topApps": {
+                    "_0": {
+                      "default": true
+                    }
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "mail",
+              "calendar"
+            ]
+          },
+          "mail",
+          {
+            "id": "mail",
+            "parentID": "essential-root-a",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/mail",
+                "savedTitle": "Mail"
+              }
+            },
+            "childrenIds": []
+          },
+          "calendar",
+          {
+            "id": "calendar",
+            "parentID": "essential-root-a",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/calendar",
+                "savedTitle": "Calendar"
+              }
+            },
+            "childrenIds": []
+          },
+          "essential-root-b",
+          {
+            "id": "essential-root-b",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "topApps": {
+                    "_0": {
+                      "custom": {
+                        "_0": {
+                          "directoryBasename": "Profile 2",
+                          "machineID": "fictional-machine"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "design"
+            ]
+          },
+          "design",
+          {
+            "id": "design",
+            "parentID": "essential-root-b",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/design",
+                "savedTitle": "Design library"
+              }
+            },
+            "childrenIds": []
+          },
+          "personal-pinned",
+          {
+            "id": "personal-pinned",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "personal"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "personal-folder",
+              "personal-home"
+            ]
+          },
+          "personal-folder",
+          {
+            "id": "personal-folder",
+            "parentID": "personal-pinned",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "personal-docs",
+              "personal-nested"
+            ],
+            "title": "Resources"
+          },
+          "personal-docs",
+          {
+            "id": "personal-docs",
+            "parentID": "personal-folder",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/personal/docs",
+                "savedTitle": "Documentation"
+              }
+            },
+            "childrenIds": []
+          },
+          "personal-nested",
+          {
+            "id": "personal-nested",
+            "parentID": "personal-folder",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "personal-reference"
+            ],
+            "title": "Reference"
+          },
+          "personal-reference",
+          {
+            "id": "personal-reference",
+            "parentID": "personal-nested",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/personal/getting-started",
+                "savedTitle": "Getting started"
+              }
+            },
+            "childrenIds": []
+          },
+          "personal-home",
+          {
+            "id": "personal-home",
+            "parentID": "personal-pinned",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/personal/home",
+                "savedTitle": "Start page"
+              }
+            },
+            "childrenIds": []
+          },
+          "personal-open",
+          {
+            "id": "personal-open",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "personal"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "personal-today"
+            ]
+          },
+          "personal-today",
+          {
+            "id": "personal-today",
+            "parentID": "personal-open",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/personal/today",
+                "savedTitle": "Today"
+              }
+            },
+            "childrenIds": []
+          },
+          "reading-pinned",
+          {
+            "id": "reading-pinned",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "reading"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "reading-folder",
+              "reading-home"
+            ]
+          },
+          "reading-folder",
+          {
+            "id": "reading-folder",
+            "parentID": "reading-pinned",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "reading-docs",
+              "reading-nested"
+            ],
+            "title": "Resources"
+          },
+          "reading-docs",
+          {
+            "id": "reading-docs",
+            "parentID": "reading-folder",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/reading/docs",
+                "savedTitle": "Documentation"
+              }
+            },
+            "childrenIds": []
+          },
+          "reading-nested",
+          {
+            "id": "reading-nested",
+            "parentID": "reading-folder",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "reading-reference"
+            ],
+            "title": "Reference"
+          },
+          "reading-reference",
+          {
+            "id": "reading-reference",
+            "parentID": "reading-nested",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/reading/getting-started",
+                "savedTitle": "Getting started"
+              }
+            },
+            "childrenIds": []
+          },
+          "reading-home",
+          {
+            "id": "reading-home",
+            "parentID": "reading-pinned",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/reading/home",
+                "savedTitle": "Start page"
+              }
+            },
+            "childrenIds": []
+          },
+          "reading-open",
+          {
+            "id": "reading-open",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "reading"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "reading-today"
+            ]
+          },
+          "reading-today",
+          {
+            "id": "reading-today",
+            "parentID": "reading-open",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/reading/today",
+                "savedTitle": "Today"
+              }
+            },
+            "childrenIds": []
+          },
+          "work-pinned",
+          {
+            "id": "work-pinned",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "work"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "work-folder",
+              "work-home"
+            ]
+          },
+          "work-folder",
+          {
+            "id": "work-folder",
+            "parentID": "work-pinned",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "work-docs",
+              "work-nested"
+            ],
+            "title": "Resources"
+          },
+          "work-docs",
+          {
+            "id": "work-docs",
+            "parentID": "work-folder",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/work/docs",
+                "savedTitle": "Documentation"
+              }
+            },
+            "childrenIds": []
+          },
+          "work-nested",
+          {
+            "id": "work-nested",
+            "parentID": "work-folder",
+            "data": {
+              "list": {}
+            },
+            "childrenIds": [
+              "work-reference"
+            ],
+            "title": "Reference"
+          },
+          "work-reference",
+          {
+            "id": "work-reference",
+            "parentID": "work-nested",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/work/getting-started",
+                "savedTitle": "Getting started"
+              }
+            },
+            "childrenIds": []
+          },
+          "work-home",
+          {
+            "id": "work-home",
+            "parentID": "work-pinned",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/work/home",
+                "savedTitle": "Start page"
+              }
+            },
+            "childrenIds": []
+          },
+          "work-open",
+          {
+            "id": "work-open",
+            "parentID": null,
+            "data": {
+              "itemContainer": {
+                "containerType": {
+                  "spaceItems": {
+                    "_0": "work"
+                  }
+                }
+              }
+            },
+            "childrenIds": [
+              "work-today"
+            ]
+          },
+          "work-today",
+          {
+            "id": "work-today",
+            "parentID": "work-open",
+            "data": {
+              "tab": {
+                "savedURL": "https://example.com/work/today",
+                "savedTitle": "Today"
+              }
+            },
+            "childrenIds": []
+          }
+        ],
+        "topAppsContainerIDs": [
+          {
+            "default": true
+          },
+          "essential-root-a",
+          {
+            "custom": {
+              "_0": {
+                "directoryBasename": "Profile 2",
+                "machineID": "fictional-machine"
+              }
+            }
+          },
+          "essential-root-b"
+        ]
+      }
+    ]
+  },
+  "firebaseSyncState": {
+    "syncData": {
+      "orderedSpaceIDs": {
+        "value": [
+          "personal",
+          "reading",
+          "work"
+        ]
+      }
+    }
+  }
+}

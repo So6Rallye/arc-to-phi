@@ -1,0 +1,10 @@
+private/
+node_modules/
+__pycache__/
+*.log
+*.lock
+*.tmp
+.env
+.env.*
+Thumbs.db
+.DS_Store

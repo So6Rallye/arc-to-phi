@@ -1,0 +1,30 @@
+name: Bug report / Signaler un bug
+description: Report a reproducible migration problem, without private browsing data.
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach sidebar files, journals, tokens or private URLs. Ne joignez aucune donnée de navigation privée."
+  - type: input
+    id: versions
+    attributes:
+      label: Windows, Phi and Node.js versions / Versions
+      placeholder: "Windows 11; Phi x.x.x; Node 22.x"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / Étapes
+      description: Prefer the fictional example. Include selected categories and whether destinations were new or existing.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior / Résultat attendu et observé
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Sanitized error / Erreur anonymisée

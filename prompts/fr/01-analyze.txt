@@ -1,0 +1,21 @@
+Je veux migrer ma structure Arc vers Phi sur cet ordinateur Windows, avec le skill officiel phi-browser installé par Phi.
+
+Commence par une analyse en lecture seule. Ne modifie pas encore mes espaces, profils, favoris ou onglets.
+
+1. Lis SKILL.md du skill phi-browser installé, puis references/install.md et references/management.md. Consulte references/verbs.md pour les capacités ou paramètres que la documentation principale ne précise pas. Vérifie la version de Phi, les chemins et Node >= 22. Utilise le runner officiel et son transport de gestion ; ne modifie pas directement les fichiers internes de Phi.
+
+2. Vérifie les réglages « Allow agents to control Phi » et « Allow agents to operate your Spaces ». Si un réglage est désactivé, explique lequel activer sans contourner le refus. Ne révèle et ne copie aucun jeton de connexion.
+
+3. Localise ma source Arc. Sur l’installation Windows utilisée comme référence, elle était sous :
+%LOCALAPPDATA%\Packages\TheBrowserCompany.Arc_*\LocalCache\Local\Arc\StorableSidebar.json
+Découvre le chemin réel. Si plusieurs sources sont plausibles, demande laquelle utiliser. Analyse le schéma réel : ne suppose pas des identifiants ou une structure identiques à un exemple.
+
+4. Enregistre dans le dossier de travail une copie locale de la source utilisée et un inventaire de Phi avant migration. Garde les données de navigation et rapports détaillés dans un sous-dossier private exclu de Git. Ne publie aucune URL privée ni donnée de navigation.
+
+5. Analyse les profils Arc, les espaces et leurs associations, les Essentiels par profil, les épingles par espace, dossiers imbriqués, onglets ordinaires et vues partagées. Conserve les identifiants source, noms, URL, ordre et hiérarchie. Repère les éléments non pris en charge.
+
+6. Prépare un plan local avec empreinte du fichier source, comptages et correspondances Arc → Phi. Identifie les objets existants réutilisables. Plusieurs espaces Arc peuvent partager un profil : respecte cette association. Ne fusionne jamais deux profils Arc distincts. Ne déduis pas les correspondances du seul nom « Default » ou « Profile 1 ».
+
+7. Présente un résumé des correspondances, créations prévues, adaptations et ambiguïtés. Ne considère pas un fichier de favoris HTML comme une sauvegarde complète de la structure Arc.
+
+Arrête-toi après le plan, sans mutation de Phi. Je te donnerai ensuite le prompt d’application.
