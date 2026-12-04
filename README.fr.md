@@ -6,9 +6,11 @@
 
 ![Windows](https://img.shields.io/badge/plateforme-Windows-355e4b) ![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-355e4b) ![Licence MIT](https://img.shields.io/badge/licence-MIT-355e4b)
 
-Un assistant local avec des cases à cocher pour les espaces, Essentiels, dossiers, favoris et onglets. Vérifiez les destinations avant l’import, puis contrôlez le résultat dans Phi. Une méthode avec votre propre agent local est également disponible.
+Un assistant local avec des cases à cocher pour les espaces, Essentiels, dossiers, favoris et onglets. Vérifiez les destinations avant l’import, puis contrôlez le résultat dans Phi.
 
-![Aperçu d’un import fictif avant application](docs/assets/review.png)
+**Choisissez votre méthode :** utilisez l’application graphique ci-dessous (**aucun agent IA nécessaire**), ou suivez le [guide avec un agent local](docs/fr/agent-guide.md). Les deux méthodes fonctionnent sur le même ordinateur Windows que Phi.
+
+![Sélection individuelle de dossiers, favoris et onglets dans un espace fictif](docs/assets/customize.fr.png)
 
 ## Démarrer
 
@@ -23,6 +25,29 @@ Prérequis : **Windows**, **Node.js 22 ou plus récent**, **Phi Browser** et une
 Consultez le [guide de démarrage](docs/fr/getting-started.md) et le [dépannage](docs/fr/troubleshooting.md) pour les détails et la reprise.
 
 **Essayer sans modifier Phi :** lancez `npm run demo` et ouvrez l’adresse locale affichée. La démo utilise des données fictives et désactive l’import.
+
+## Le parcours en images
+
+La sélection ci-dessus montre un favori décoché, un lien imbriqué conservé et un onglet ordinaire sélectionné pour être enregistré dans un dossier de favoris. Vos choix sont résumés avant l’import.
+
+<details>
+<summary>Voir les écrans de démarrage, de confirmation et de résultat vérifié</summary>
+
+**1. Choisir la source Arc.** Détectez l’installation Windows ou choisissez un fichier de barre latérale, puis connectez Phi. Cette étape ne réalise aucun import.
+
+![Choix du fichier de barre latérale Arc](docs/assets/start.fr.png)
+
+**2. Vérifier et confirmer.** Contrôlez les profils, les noms de destination et les quantités. Le bouton d’import reste désactivé tant que la confirmation n’est pas cochée.
+
+![Plan de la même sélection fictive, en attente de confirmation](docs/assets/review.fr.png)
+
+**3. Lire le résultat de la vérification.** L’application compare les objets créés au plan. Cette capture provient du même import fictif, réellement exécuté et vérifié dans une instance Phi séparée.
+
+![Vérification réussie de l’import fictif](docs/assets/verified.fr.png)
+
+</details>
+
+Toutes les captures utilisent des données de navigation fictives. Les étapes illustrées sont dans le [guide de démarrage](docs/fr/getting-started.md).
 
 ## Ce qui est transféré
 

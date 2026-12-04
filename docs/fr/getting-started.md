@@ -2,6 +2,8 @@
 
 [Accueil](../../README.fr.md) · [English](../en/getting-started.md)
 
+L’application graphique s’utilise sans Codex, Claude ou autre agent IA. Le [guide avec un agent](agent-guide.md) propose une méthode facultative distincte. Les captures suivent une même sélection fictive, jusqu’à son import réel de test dans une instance Phi séparée.
+
 ## 1. Préparer
 
 Installez [Node.js](https://nodejs.org/) 22 ou plus récent et Phi Browser. Conservez une sauvegarde de la barre latérale Arc. Utilisez une copie récente et évitez de modifier Arc pendant la préparation et l’import.
@@ -22,6 +24,8 @@ Si plusieurs sources existent ou si aucune n’est trouvée, utilisez le sélect
 
 L’application se connecte à Phi en lecture seule pour proposer les destinations. En cas d’échec, consultez le [dépannage](troubleshooting.md), puis cliquez sur **Se connecter à Phi**. L’analyse et la connexion ne réalisent aucun import.
 
+![Choix de la source et prérequis Phi](../assets/start.fr.png)
+
 ## 3. Personnaliser
 
 - Pour chaque profil Arc, créez un profil au nom distinct ou choisissez explicitement un profil Phi existant. Deux profils Arc distincts ne peuvent pas être fusionnés dans une même destination.
@@ -33,13 +37,21 @@ L’application se connecte à Phi en lecture seule pour proposer les destinatio
 
 Cette version crée les nouveaux espaces dans l’ordre Arc. Elle ne réordonne pas les espaces Phi existants et ne propose pas de glisser-déposer. Les favoris et Essentiels sont ajoutés après le contenu existant, sans recherche de liens correspondants ni dédoublonnage.
 
+![Un espace fictif avec un favori décoché et un onglet sélectionné pour être conservé dans les favoris](../assets/customize.fr.png)
+
+Dans cet exemple, **Documentation** est décoché, **Getting started** reste dans ses dossiers parents et **Today** est conservé comme favori plutôt qu’ouvert. Les noms des nouvelles destinations sont modifiables avant de vérifier le plan.
+
 ## 4. Vérifier et importer
 
 Cliquez sur **Vérifier le plan**. Vérifiez destinations, associations aux profils et quantités. Cochez la confirmation, puis **Importer dans Phi**.
 
+![La sélection et les destinations en attente de confirmation](../assets/review.fr.png)
+
 Gardez Phi, l’application et sa console ouverts, sans modifier les destinations. Les créations confirmées sont inscrites dans `private/runs/<identifiant>/journal.json`. Une écriture interrompue sans identifiant enregistré bloque la reprise automatique pour éviter les doublons.
 
 L’application relit les objets dans Phi et n’annonce la réussite que si la comparaison correspond au plan. Un onglet redirigé peut être signalé comme différent même s’il a chargé. La vérification contrôle identifiants, URL et ordre ; elle ne prouve ni les connexions aux sites, ni l’exactitude des couleurs, ni la persistance future du navigateur.
+
+![Le même import fictif après vérification réelle réussie](../assets/verified.fr.png)
 
 ## 5. Vérifier ou reprendre
 

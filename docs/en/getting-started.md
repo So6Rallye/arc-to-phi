@@ -2,6 +2,8 @@
 
 [Home](../../README.md) · [Français](../fr/getting-started.md)
 
+You can use the graphical application without Codex, Claude or another AI agent. The [agent guide](agent-guide.md) is a separate optional method. The images below follow one fictional selection all the way through an actual test import in a separate Phi instance.
+
 ## 1. Prepare
 
 Install [Node.js](https://nodejs.org/) 22 or newer and Phi Browser. Keep an Arc sidebar backup before migrating. Use a fresh copy of the sidebar and avoid changing Arc while preparing or importing a plan.
@@ -22,6 +24,8 @@ If the source is missing or ambiguous, use the file picker. Every plan uses a sa
 
 The app connects to Phi in read-only mode to list possible destinations. If this fails, follow [Troubleshooting](troubleshooting.md), then choose **Connect to Phi**. Scanning and connecting do not import anything.
 
+![Source selection and Phi prerequisites](../assets/start.png)
+
 ## 3. Customize
 
 - For each Arc profile, choose **Create a new profile**, or explicitly select an existing Phi profile. Choose unique names for new profiles. Distinct Arc profiles cannot share a Phi destination profile.
@@ -33,13 +37,21 @@ The app connects to Phi in read-only mode to list possible destinations. If this
 
 The first version uses Arc's space order when creating new spaces. It does not reorder existing Phi spaces or offer drag-and-drop ordering. Bookmarks and Essentials are appended after existing content. It does not match or deduplicate pre-existing links.
 
+![An example space with one bookmark excluded and one ordinary tab selected for bookmark-folder storage](../assets/customize.png)
+
+In this example, **Documentation** is unchecked, **Getting started** remains inside its parent folders, and **Today** is saved as a bookmark rather than opened. New destination names can be changed before reviewing.
+
 ## 4. Review and import
 
 Choose **Review import**. Check destination names, profile associations and counts. Check the confirmation box, then choose **Import to Phi**.
 
+![The selected items and destinations awaiting confirmation](../assets/review.png)
+
 Keep Phi, the application and its console open. Do not edit the destination spaces during import. Each confirmed creation is saved in `private/runs/<run-id>/journal.json`. An interrupted write without a recorded identity blocks automatic resumption to prevent duplicates.
 
 The app reads the imported objects back and reports success only if they match the plan. Open tabs that redirect can be reported as different even if they loaded successfully. The check confirms selected object identities, URLs and ordering; it does not confirm website sign-ins, exact visual colors or future browser persistence.
+
+![The same fictional import after successful live verification](../assets/verified.png)
 
 ## 5. Verify or resume
 

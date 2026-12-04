@@ -19,6 +19,7 @@ Final automated suite: **37 tests passed**. See the [independent Opus review](RE
 - The live test exposed an initial-navigation race: a newly created tab can briefly report a blank URL. Verification now waits briefly for that state to settle; a regression test covers it.
 - Bookmark-folder mode verified after restarting only the separate Phi process: no differences in profiles, spaces, Essentials, bookmarks, hierarchy or order. The expected 2 profiles, 3 spaces, 3 Essentials, 12 bookmarks and 9 folders remained.
 - The open-tab limitation was checked against actual URL lists, not solely runtime tab identities: the inspected restored test spaces contained blank/new-tab entries instead of the expected imported URLs. Runtime tab identities can also change after restart, so identity-only open-tab verification is scoped to the same Phi session.
+- Illustrated documentation captured from a complete fictional UI run: exclude one bookmark, select one ordinary tab for bookmark-folder storage, rename destinations, confirm through the interface and read back the result. The plan and successful result agree: 2 new profiles, 3 spaces, 3 Essentials, 9 bookmarks and 7 folders (24 created objects). English and French images show this same selection; no personal browsing data is used.
 
 ## Not yet checked
 

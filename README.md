@@ -6,9 +6,11 @@
 
 ![Windows](https://img.shields.io/badge/platform-Windows-355e4b) ![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-355e4b) ![MIT license](https://img.shields.io/badge/license-MIT-355e4b)
 
-A local migration assistant with checkboxes for spaces, Essentials, folders, bookmarks and open tabs. Preview the destinations before importing, then verify the result in Phi. An agent-based method is also included for people who prefer working with their own local assistant.
+A local migration assistant with checkboxes for spaces, Essentials, folders, bookmarks and open tabs. Preview the destinations before importing, then verify the result in Phi.
 
-![Reviewing a fictional import before making changes](docs/assets/review.png)
+**Choose your path:** use the graphical app below (**no AI agent required**), or follow the [local-agent guide](docs/en/agent-guide.md) with your own assistant. Both approaches run on the Windows computer where Phi is installed.
+
+![Selecting individual folders, bookmarks and tabs in an example space](docs/assets/customize.png)
 
 ## Start here
 
@@ -23,6 +25,29 @@ You need **Windows**, **Node.js 22 or newer**, **Phi Browser**, and an Arc Windo
 For detailed instructions and recovery, see [Getting started](docs/en/getting-started.md) and [Troubleshooting](docs/en/troubleshooting.md).
 
 **Preview without touching Phi:** run `npm run demo` and open the local address it prints. The demo uses fictional data and disables import.
+
+## The workflow in pictures
+
+The selection above shows a bookmark excluded, a nested link retained, and an ordinary tab selected for storage in a bookmark folder. Your choices are summarized before import.
+
+<details>
+<summary>See the start, confirmation and verified-result screens</summary>
+
+**1. Choose an Arc source.** Detect the Windows installation or select a sidebar file, then connect to Phi. This step does not import anything.
+
+![Choosing the Arc sidebar file](docs/assets/start.png)
+
+**2. Review and confirm.** Check profile mappings, destination names and counts. The import button stays disabled until you check the confirmation box.
+
+![Import plan awaiting confirmation, using the same fictional selection](docs/assets/review.png)
+
+**3. Read the verification result.** The app compares the created objects with your plan. This screenshot comes from the same fictional import, actually run and verified in a separate Phi instance.
+
+![Successful verification of the fictional import](docs/assets/verified.png)
+
+</details>
+
+All screenshots use fictional browsing data. For the illustrated instructions, see [Getting started](docs/en/getting-started.md).
 
 ## What moves
 
